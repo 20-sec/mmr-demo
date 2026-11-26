@@ -520,6 +520,7 @@ blockquote { font-family: var(--font-quote); font-style: italic; font-size: 1.45
 
 /* Blickwinkel-Beitrag: themenbezogener Cover-Hero + Prosa */
 .beitrag-hero { position: relative; min-height: 56vh; display: flex; align-items: flex-end; background-size: cover; background-position: center; color: #fff; }
+.beitrag-hero__bild { position: absolute; inset: 0; border-radius: 0; }
 .beitrag-hero__scrim { position: absolute; inset: 0; background: linear-gradient(to top, rgba(15,20,8,.93), rgba(15,20,8,.4) 55%, rgba(15,20,8,.25)); }
 .beitrag-hero__inner { position: relative; padding-top: var(--s-l); padding-bottom: var(--s-l); }
 .beitrag-hero .eyebrow { color: var(--gruen-signal); }
