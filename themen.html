@@ -45,7 +45,7 @@
     .tw-bar { display: flex; align-items: center; gap: var(--s-m); flex-wrap: wrap; margin: var(--s-l) 0 var(--s-m); }
     .tw-count { font-size: .95rem; color: var(--muted); }
     .tw-reset { font-size: .9rem; color: var(--gruen-tief); font-weight: 600; cursor: pointer; background: none; border: none; padding: 0; }
-    .tw-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: var(--s-m); }
+    .tw-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: var(--s-m); }
     /* Themen-Uebersicht: Liste links, Partner-Spalte rechts (sticky) */
     .tw-cols { display: grid; grid-template-columns: minmax(0, 1fr) 260px; gap: var(--s-l); align-items: start; }
     .tw-aside { position: sticky; top: var(--s-m); }
@@ -153,6 +153,10 @@
 
   // Inhalts-Index aller Beitraege (redaktionelle Themen-Tags je Stueck)
   var PIECES = [
+    {"title": "„Die Markennamen der Mitte sind verbrannt“", "who": "Prof. Dr. Thomas Mayer", "href": "interviews/thomas-mayer-parteien.html", "fmt": "Interview", "tags": ["Politik", "Wirtschaft", "Freiheit"]},
+    {"title": "Lachgasflaschen, Batteriebrände und ein Geschäft mit dem Müll", "who": "Benedict von Spankeren zu Reventlow und Julius Trunk", "href": "interviews/wasteer-abfall.html", "fmt": "Interview", "tags": ["Wirtschaft", "Innovation", "Digitalisierung"]},
+    {"title": "Patient Pflege: Wer kümmert sich um die, die sich kümmern?", "who": "Gabriela Heins", "href": "interviews/heins-patient-pflege.html", "fmt": "Interview", "tags": ["Gesundheit", "Gesellschaft"]},
+    {"title": "„Wer politische Verantwortung übernehmen will, muss mehr leisten als Protest“", "who": "Frank-Christian Hansel", "href": "interviews/hansel-regierungsfaehigkeit.html", "fmt": "Interview", "tags": ["Politik", "Freiheit", "Wirtschaft"]},
     {"title": "Wenn Wahrheit zur Sensation wird", "who": "Prof. Dr. Riccardo Wagner", "href": "interviews/wagner-medienwandel.html", "fmt": "Interview", "tags": ["Medien", "Gesellschaft", "Innovation"]},
     {"title": "Der Lockruf Europas", "who": "Veronika Wetzel", "href": "kolumnen/afrika-neu-gelesen-lockruf.html", "fmt": "Kolumne", "tags": ["Gesellschaft", "Politik", "Geopolitik"]},
     {"title": "Der Staat wird zum Scheinriesen", "who": "Ralf M. Ruthardt", "href": "blickwinkel/staat-wird-zum-scheinriesen.html", "fmt": "Blickwinkel", "tags": ["Politik", "Freiheit", "Wirtschaft"]},
